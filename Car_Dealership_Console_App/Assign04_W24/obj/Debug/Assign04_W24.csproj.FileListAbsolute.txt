@@ -1,0 +1,7 @@
+C:\Users\ckmol\OneDrive - Lambton College\Course Folders\C# Programming\Assign04_W24\Assign04_W24\Assign04_W24\bin\Debug\Assign04_W24.exe.config
+C:\Users\ckmol\OneDrive - Lambton College\Course Folders\C# Programming\Assign04_W24\Assign04_W24\Assign04_W24\bin\Debug\Assign04_W24.exe
+C:\Users\ckmol\OneDrive - Lambton College\Course Folders\C# Programming\Assign04_W24\Assign04_W24\Assign04_W24\bin\Debug\Assign04_W24.pdb
+C:\Users\ckmol\OneDrive - Lambton College\Course Folders\C# Programming\Assign04_W24\Assign04_W24\Assign04_W24\obj\Debug\Assign04_W24.csproj.AssemblyReference.cache
+C:\Users\ckmol\OneDrive - Lambton College\Course Folders\C# Programming\Assign04_W24\Assign04_W24\Assign04_W24\obj\Debug\Assign04_W24.csproj.CoreCompileInputs.cache
+C:\Users\ckmol\OneDrive - Lambton College\Course Folders\C# Programming\Assign04_W24\Assign04_W24\Assign04_W24\obj\Debug\Assign04_W24.exe
+C:\Users\ckmol\OneDrive - Lambton College\Course Folders\C# Programming\Assign04_W24\Assign04_W24\Assign04_W24\obj\Debug\Assign04_W24.pdb
